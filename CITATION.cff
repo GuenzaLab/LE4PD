@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this release and the relevant original LE4PD publications."
+title: "Langevin Equation for Protein Dynamics (LE4PD)"
+type: software
+authors:
+  - family-names: Guenza
+    given-names: Marina G.
+    orcid: "https://orcid.org/0000-0002-1151-4766"
+    affiliation: "University of Oregon"
+  - family-names: Copperman
+    given-names: Jeremy
+  - family-names: Beyerle
+    given-names: Eric R.
+    orcid: "https://orcid.org/0000-0001-5717-3197"
+version: "0.3"
+license: GPL-3.0-only
+repository-code: "https://github.com/GuenzaLab/LE4PD"
+url: "https://github.com/GuenzaLab/LE4PD"
+abstract: "Python interface to the GuenzaLab LE4PD Fortran implementation for coarse-grained analysis of protein relaxation dynamics. This archival release preserves the publicly available version 0.3 with updated attribution and citation metadata."
